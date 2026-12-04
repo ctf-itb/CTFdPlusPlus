@@ -4,10 +4,11 @@ import re
 
 from werkzeug.utils import secure_filename
 
+from CTFd.constants.setup import DEFAULTS
 from CTFd.models import db
 from CTFd.utils import get_config, uploads
 
-DEFAULT_AI_SOURCE_REGEX = r"^https://chat\.deepseek\.com/share/[A-Za-z0-9_-]+$"
+DEFAULT_AI_SOURCE_REGEX = DEFAULTS["ai_source_regex"]
 DEFAULT_SOLVER_TOTAL_SIZE_LIMIT = 10 * 1024 * 1024
 DEFAULT_SOLVER_REQUEST_SIZE_OVERHEAD = 1024 * 1024
 

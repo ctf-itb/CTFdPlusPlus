@@ -21,6 +21,7 @@ from CTFd.constants.email import (
     DEFAULT_VERIFICATION_EMAIL_SUBJECT,
 )
 from CTFd.constants.languages import SELECT_LANGUAGE_LIST
+from CTFd.constants.setup import DEFAULTS
 from CTFd.forms import BaseForm
 from CTFd.forms.fields import SubmitField
 from CTFd.utils.csv import get_dumpable_tables
@@ -191,7 +192,7 @@ class CustomSettingsForm(BaseForm):
     ai_source_regex = StringField(
         "AI Source",
         description="Regex for accepted AI Source URLs. Leave blank to accept any AI Source.",
-        default=r"^https://chat\.deepseek\.com/share/[A-Za-z0-9_-]+$",
+        default=DEFAULTS["ai_source_regex"],
     )
     solver_file_limit = IntegerField(
         "Solver / Script File Limit",
