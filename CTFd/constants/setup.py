@@ -14,7 +14,7 @@ DEFAULTS = {
     # Visual/Style Settings
     "ctf_theme": DEFAULT_THEME,
     # Custom challenge submission metadata
-    "ai_source_regex": r"^https://(?:chat\.deepseek\.com/share|(?:chatgpt\.com|chat\.openai\.com)/share(?:/e)?|claude\.ai/share|(?:gemini\.google\.com|g\.co/gemini)/share)/[A-Za-z0-9_-]+$",
+    "ai_source_regex": r"^https://(?:chat\.deepseek\.com/share|(?:www\.)?(?:chatgpt\.com|chat\.openai\.com)/(?:share(?:/e)?|s)|(?:www\.)?claude\.ai/share|share\.gemini\.google|gemini\.google\.com(?:/u/\d+)?/share|g\.co/gemini/share)/[A-Za-z0-9_-]+/?(?:\?[A-Za-z0-9_=&.%+~:/-]*)?$",
     "solver_file_limit": 0,
     "solver_total_size_limit": 10485760,
     # Visibility Settings
